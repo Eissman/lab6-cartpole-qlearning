@@ -1,0 +1,23 @@
+{
+    "demo_seed": 300000,
+    "random": {
+        "policy": "Random policy",
+        "seed": 300000,
+        "reward": 18.0,
+        "steps": 18,
+        "terminated": true,
+        "truncated": false,
+        "frames": 5,
+        "file": "animations/cartpole_random.gif"
+    },
+    "trained": {
+        "policy": "Trained Q-learning",
+        "seed": 300000,
+        "reward": 500.0,
+        "steps": 500,
+        "terminated": false,
+        "truncated": true,
+        "frames": 101,
+        "file": "animations/cartpole_trained.gif"
+    }
+}

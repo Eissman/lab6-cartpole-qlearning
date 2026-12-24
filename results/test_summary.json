@@ -1,0 +1,37 @@
+{
+    "test_episodes": 100,
+    "test_seed_start": 200000,
+    "baseline": {
+        "experiment": "random",
+        "seed": -1,
+        "selected": false,
+        "episodes": 100,
+        "mean_reward": 21.83,
+        "std_reward": 12.517232122158635,
+        "median_reward": 19.0,
+        "min_reward": 9.0,
+        "max_reward": 85.0,
+        "full_episode_rate_percent": 0.0,
+        "target_rate_percent": 0.0,
+        "evaluation_seconds": 0.011019900004612282,
+        "target_reached": false
+    },
+    "selected_agent": {
+        "experiment": "angle_focus",
+        "seed": 42,
+        "selected": true,
+        "episodes": 100,
+        "mean_reward": 500.0,
+        "std_reward": 0.0,
+        "median_reward": 500.0,
+        "min_reward": 500.0,
+        "max_reward": 500.0,
+        "full_episode_rate_percent": 100.0,
+        "target_rate_percent": 100.0,
+        "evaluation_seconds": 0.30276160000357777,
+        "target_reached": true
+    },
+    "reward_gain": 478.17,
+    "relative_improvement_percent": 2190.426019239579,
+    "reward_ratio": 22.90426019239579
+}

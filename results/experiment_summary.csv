@@ -1,0 +1,4 @@
+experiment,bins,states,q_values,runs,mean_validation_reward,std_validation_reward,min_validation_reward,max_validation_reward,mean_last_100_reward,mean_state_coverage,mean_training_seconds,successful_runs
+angle_focus,"(1, 1, 12, 12)",144,288,3,500.00000000,0.00000000,500.00000000,500.00000000,349.78333333,73.37962963,12.71928260,3
+balanced,"(3, 3, 12, 12)",1296,2592,3,489.85000000,7.18064528,484.50000000,500.00000000,333.41000000,35.33950617,9.94010467,3
+original,"(6, 12, 6, 12)",5184,10368,3,21.65000000,3.94356015,18.10000000,27.15000000,24.37000000,7.13734568,1.04981573,0

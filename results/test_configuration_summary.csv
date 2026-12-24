@@ -1,0 +1,4 @@
+experiment,runs,mean_test_reward,std_test_reward,min_run_mean,max_run_mean,mean_full_episode_rate,successful_runs
+original,3,23.819999999999997,3.824508683042393,19.55,28.83,0.0,0
+balanced,3,477.53999999999996,16.263308396510226,462.02,500.0,74.66666666666667,1
+angle_focus,3,500.0,0.0,500.0,500.0,100.0,3

@@ -1,0 +1,22 @@
+{
+    "experiment": "angle_focus",
+    "seed": 42,
+    "best_episode": 500,
+    "best_validation_mean": 500.0,
+    "best_validation_std": 0.0,
+    "configuration_mean_validation_reward": 500.0,
+    "configuration_std_validation_reward": 0.0,
+    "bins": [
+        1,
+        1,
+        12,
+        12
+    ],
+    "states": 144,
+    "q_values": 288,
+    "target_mean_reward": 475.0,
+    "target_reached": true,
+    "source_model": "models/runs/angle_focus_seed_42.npz",
+    "model_file": "models/best_agent.npz",
+    "selection_metric": "validation_mean_reward"
+}
